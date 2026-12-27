@@ -1,5 +1,6 @@
 ---
-title: First miles
+title: "The path of Unpredictability "
 date: 2026-12-27
+photo: /uploads/IMG_4536.jpeg
 ---
-This is a sample post. Replace it with your first ride story.
+i like riding bikes a lot
