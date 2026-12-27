@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} | {% endif %}The Homeless Cyclist</title>
+  <meta name="description" content="Bikepacking stories, routes and gear from The Homeless Cyclist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600&family=Oswald:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">The Homeless Cyclist</a>
+    <nav>
+      <a href="/blog/">Journal</a>
+      <a href="/gear/">Gear</a>
+      <a href="/about/">About</a>
+      <a href="/shop/">Shop</a>
+    </nav>
+  </header>
+  <main>{{ content | safe }}</main>
+  <footer>Ride on. &copy; The Homeless Cyclist</footer>
+</body>
+</html>
