@@ -74,3 +74,11 @@ footer .social,footer .social:hover{line-height:0;background:none;display:inline
 footer .social:hover{transform:scale(1.08)}
 footer .social img.yt{width:80px;height:auto;margin-right:6px}
 footer .social img.ig,footer .social img.tt{width:68px;height:auto}
+
+/* About page: story on the left, staggered photos on the right */
+.about{width:min(1000px,calc(100vw - 32px));margin-left:50%;transform:translateX(-50%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.about-text h2{margin-top:0}
+.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;padding-bottom:12px}
+.about-photos img{display:block;width:100%;background:#fff;padding:7px;box-shadow:6px 6px 0 var(--pink);transform:rotate(-2deg)}
+.about-photos img+img{margin-top:56px;transform:rotate(2deg)}
+@media (max-width:700px){.about{grid-template-columns:minmax(0,1fr);gap:20px}}
