@@ -59,7 +59,10 @@ header::after,footer::before{content:"";height:20px;background:url("/uploads/cha
 header::after{width:calc(100% + 32px);margin:0 -16px -16px}
 footer::before{position:absolute;top:0;left:0;right:0}
 
-/* Footer with YouTube link at the bottom right */
+/* Footer with spinning social links at the bottom right */
 footer{position:relative;background:transparent;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:40px 16px 20px}
-footer .youtube{margin-left:auto;line-height:0;background:none}
-footer .youtube img{width:80px;height:auto}
+footer .socials{margin-left:auto;display:flex;align-items:center;gap:4px}
+footer .social,footer .social:hover{line-height:0;background:none;display:inline-block;transition:transform .15s ease}
+footer .social:hover{transform:scale(1.08)}
+footer .social img.yt{width:80px;height:auto;margin-right:6px}
+footer .social img.ig,footer .social img.tt{width:68px;height:auto}
