@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Tilt+Neon&display=swap");
 
 /* Change these four colors to restyle the whole site */
 :root{--paper:#f2f0e9;--ink:#111;--pink:#e0245e;--tape:#ffe34d}
@@ -23,14 +23,4 @@ a:hover{background:var(--tape)}
 h2{display:inline-block;background:var(--tape);padding:2px 12px;transform:rotate(-1deg)}
 
 .posts{list-style:none;padding:0}
-.posts li{background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:14px;margin-bottom:18px}
-.posts a{font-weight:700}
-.date{display:block;font-size:.8rem;color:#555}
-
-img{max-width:100%;height:auto}
-article img{display:block;margin:20px auto;max-height:70vh;width:auto;background:#fff;padding:8px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--pink)}
-article img.small{max-width:45%}
-article img.medium{max-width:75%}
-article img.full{width:100%;max-height:none}
-
-footer{text-align:center;padding:24px;background:var(--ink);color:#fff;border-top:6px solid var(--pink)}
+.posts li{background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0
