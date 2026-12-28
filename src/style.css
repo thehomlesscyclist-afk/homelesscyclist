@@ -6,7 +6,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 "Space Mono",monospace;overflow-wrap:break-word}
 
-header{background:var(--ink);padding:16px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-bottom:6px solid var(--pink)}
+header{background:var(--ink);padding:16px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 header a{color:#fff;text-decoration:none}
 .brand,h1,h2,nav{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em}
 .brand{font-size:1.5rem;background:var(--pink);padding:2px 10px;transform:rotate(-2deg)}
@@ -33,7 +33,7 @@ article img.small{max-width:45%}
 article img.medium{max-width:75%}
 article img.full{width:100%;max-height:none}
 
-footer{text-align:center;padding:24px;background:var(--ink);color:#fff;border-top:6px solid var(--pink)}
+footer{text-align:center;padding:24px;background:var(--ink);color:#fff}
 
 /* Neon title */
 header .brand{font-family:"Tilt Neon",sans-serif;font-size:clamp(1.5rem,7.5vw,2.4rem);letter-spacing:-.02em;background:none;padding:0;transform:none;color:#94a3b8;
