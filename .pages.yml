@@ -11,6 +11,9 @@ content:
       - { name: title, label: Title, type: string, required: true }
       - { name: date, label: Date, type: date, required: true }
       - { name: photo, label: Photo, type: image }
+      - { name: topic, label: Tag, type: select, options: { values: [Mindset, Money, Camp, Food, Gear, Rides] } }
+      - { name: teaser, label: One-line teaser, type: string }
+      - { name: soon, label: Show as coming soon, type: boolean }
       - { name: body, label: Story, type: rich-text }
   - name: about
     label: About

@@ -82,3 +82,13 @@ footer .social img.ig,footer .social img.tt{width:68px;height:auto}
 .about-photos img{display:block;width:100%;background:#fff;padding:7px;box-shadow:6px 6px 0 var(--pink);transform:rotate(-2deg)}
 .about-photos img+img{margin-top:56px;transform:rotate(2deg)}
 @media (max-width:700px){.about{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+/* Journal cards */
+.posts li.card{position:relative;padding:0;overflow:hidden}
+.posts .card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.posts .card-body{padding:12px 14px}
+.posts .card a::after{content:"";position:absolute;inset:0}
+.posts .card p{margin:6px 0 0;font-size:.9rem;line-height:1.5}
+.tag{display:block;width:fit-content;margin-bottom:6px;padding:0 8px;background:var(--tape);font-size:.75rem;font-weight:700;text-transform:uppercase}
+main>.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;align-items:start}
+main>.posts li.card{margin:0}

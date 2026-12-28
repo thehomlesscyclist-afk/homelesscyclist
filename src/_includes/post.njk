@@ -3,7 +3,7 @@ layout: base.njk
 ---
 <article>
   <h1>{{ title }}</h1>
-  <p class="date">{{ page.date | readable }}</p>
+  <p class="date">{% if soon %}Coming soon{% else %}{{ page.date | readable }}{% endif %}</p>
   {% if photo %}<img src="{{ photo }}" alt="{{ title }}">{% endif %}
   {{ content | safe }}
 </article>
