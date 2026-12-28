@@ -53,3 +53,13 @@ header{background:transparent}
 main a{color:#f2f0e9}
 main .posts a,main a:hover{color:var(--ink)}
 article .date{color:#bbb}
+
+/* Bicycle chain under the header and above the footer */
+header::after,footer::before{content:"";height:20px;background:url("/uploads/chain.svg") center/48px 20px repeat-x}
+header::after{width:calc(100% + 32px);margin:0 -16px -16px}
+footer::before{position:absolute;top:0;left:0;right:0}
+
+/* Footer with YouTube link at the bottom right */
+footer{position:relative;background:transparent;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:40px 16px 20px}
+footer .youtube{margin-left:auto;line-height:0;background:none}
+footer .youtube img{width:80px;height:auto}
