@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Tilt+Neon&display=swap");
+
+/* Change these four colors to restyle the whole site */
+:root{--paper:#f2f0e9;--ink:#111;--pink:#e0245e;--tape:#ffe34d}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.7 "Space Mono",monospace;overflow-wrap:break-word}
+
+header{background:var(--ink);padding:16px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-bottom:6px solid var(--pink)}
+header a{color:#fff;text-decoration:none}
+.brand,h1,h2,nav{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em}
+.brand{font-size:1.5rem;background:var(--pink);padding:2px 10px;transform:rotate(-2deg)}
+nav{display:flex;flex-wrap:wrap;gap:18px;font-size:1.1rem}
+nav a:hover{background:var(--tape);color:var(--ink)}
+
+main{max-width:720px;margin:0 auto;padding:24px 16px;min-height:70vh}
+h1,h2{line-height:1.15}
+a{color:var(--ink);text-decoration-color:var(--pink);text-decoration-thickness:3px;text-underline-offset:4px}
+a:hover{background:var(--tape)}
+
+.hero{background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--pink);padding:24px 18px;margin:8px 0 40px;transform:rotate(-1deg)}
+.hero h1{font-size:clamp(2.1rem,9vw,3.6rem);margin:0 0 8px}
+h2{display:inline-block;background:var(--tape);padding:2px 12px;transform:rotate(-1deg)}
+
+.posts{list-style:none;padding:0}
+.posts li{background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:14px;margin-bottom:18px}
+.posts a{font-weight:700}
+.date{display:block;font-size:.8rem;color:#555}
+
+img{max-width:100%;height:auto}
+article img{display:block;margin:20px auto;max-height:70vh;width:auto;background:#fff;padding:8px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--pink)}
+article img.small{max-width:45%}
+article img.medium{max-width:75%}
+article img.full{width:100%;max-height:none}
+
+footer{text-align:center;padding:24px;background:var(--ink);color:#fff;border-top:6px solid var(--pink)}
+
+/* Neon title */
+header .brand{font-family:"Tilt Neon",sans-serif;font-size:clamp(1.5rem,7.5vw,2.4rem);letter-spacing:-.02em;background:none;padding:0;transform:none;color:#94a3b8;
+  text-shadow:0 0 2px #fff,0 0 8px #94a3b8,0 0 18px #94a3b8,0 0 36px #94a3b8;
+  animation:neon-on 1.2s ease-out both,neon-flicker 6s 1.2s infinite}
+header .brand:hover,header .brand:active{background:none;color:#e2e8f0}
+@keyframes neon-on{0%,30%,50%{opacity:.15}20%,40%,100%{opacity:1}}
+@keyframes neon-flicker{0%,91%,93%,95%,100%{opacity:1}92%,94%{opacity:.6}}
+@media (prefers-reduced-motion:reduce){header .brand{animation:none}}
