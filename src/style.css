@@ -20,10 +20,14 @@ a:hover{background:var(--tape)}
 
 .hero{background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--pink);padding:20px 18px;margin:8px 0 40px;transform:rotate(-1deg)}
 .hero h1{font-size:clamp(2.1rem,9vw,3.6rem);margin:0 0 14px}
-.hero .hero-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hero .hero-photos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .hero .hero-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 65%;border:2px solid var(--ink)}
+main:has(.home-grid){max-width:none;margin:0;padding:24px 16px}
+.home-grid{display:grid;grid-template-columns:minmax(0,688px) minmax(260px,380px);justify-content:space-between;align-items:start;gap:32px}
+.home-grid .latest{width:100%}
+.home-grid .latest h2{margin-top:8px}
+@media (max-width:960px){.home-grid{grid-template-columns:1fr}.home-grid .hero{margin-bottom:12px}}
 @media (max-width:520px){.hero .hero-photos{gap:6px}.hero .hero-photos img{aspect-ratio:1/1}}
-main:has(.hero){margin:0}
 h2{display:inline-block;background:var(--tape);padding:2px 12px;transform:rotate(-1deg)}
 
 .posts{list-style:none;padding:0}

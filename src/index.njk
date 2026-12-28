@@ -1,10 +1,13 @@
-<section class="hero">
-  <h1>Home is wherever the bike stops</h1>
-  <div class="hero-photos">
-    <img src="/uploads/home-hero.jpg" alt="Loaded bikepacking bike stopped in a desert wash under storm clouds">
-    <img src="/uploads/home-route66.jpg" alt="Loaded bikepacking bike in front of the Topock Route 66 mural">
-    <img src="/uploads/home-desert.jpg" alt="Loaded bikepacking bike on a desert ridge overlooking red mesas">
-  </div>
-</section>
-<h2>Latest from the road</h2>
-{% include "list.njk" %}
+<div class="home-grid">
+  <section class="hero">
+    <h1>Home is wherever the bike stops</h1>
+    <div class="hero-photos">
+      <img src="/uploads/home-hero.jpg" alt="Loaded bikepacking bike stopped in a desert wash under storm clouds">
+      <img src="/uploads/home-desert.jpg" alt="Loaded bikepacking bike on a desert ridge overlooking red mesas">
+    </div>
+  </section>
+  <aside class="latest">
+    <h2>Latest from the road</h2>
+    {% include "list.njk" %}
+  </aside>
+</div>
