@@ -43,3 +43,13 @@ header .brand:hover,header .brand:active{background:none;color:#e2e8f0}
 @keyframes neon-on{0%,30%,50%{opacity:.15}20%,40%,100%{opacity:1}}
 @keyframes neon-flicker{0%,91%,93%,95%,100%{opacity:1}92%,94%{opacity:.6}}
 @media (prefers-reduced-motion:reduce){header .brand{animation:none}}
+
+/* Dark page behind the particle rays */
+html{background:#07080c}
+body{background:transparent;color:#f2f0e9}
+header{background:transparent}
+#rays{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.hero,.posts li,h2{color:var(--ink)}
+main a{color:#f2f0e9}
+main .posts a,main a:hover{color:var(--ink)}
+article .date{color:#bbb}
